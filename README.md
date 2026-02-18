@@ -1,5 +1,10 @@
 # 💫 About Me:
-    •🔭 I’m currently working on building strong foundations in Artificial Intelligence and Machine Learning<br>	•	🤝 I’m looking to collaborate on AI/ML projects, real-world datasets, and research-driven applications<br>	•	🆘 I’m looking for help with advanced ML algorithms, deep learning, and model optimization techniques<br>	•	🌱 I’m currently learning Data Structures & Algorithms, Python for ML, and core ML concepts (Supervised & Unsupervised Learning)<br>	•	💬 Ask me about Java, OOP, beginner ML roadmap, and problem-solving strategies<br>	•	⚡ Fun fact: My goal is to become an AI/ML Engineer and build impactful intelligent systems 🚀<br>
+•🔭 I’m currently working on building strong foundations in Artificial Intelligence and Machine Learning<br>	
+•🤝 I’m looking to collaborate on AI/ML projects, real-world datasets, and research-driven applications<br>	
+•🆘 I’m looking for help with advanced ML algorithms, deep learning, and model optimization techniques<br>	
+•🌱 I’m currently learning Data Structures & Algorithms, Python for ML, and core ML concepts (Supervised & Unsupervised Learning)<br>	
+•💬 Ask me about Java, OOP, beginner ML roadmap, and problem-solving strategies<br>	
+•⚡ Fun fact: My goal is to become an AI/ML Engineer and build impactful intelligent systems 🚀<br>
 
 
 ## 🌐 Socials:
